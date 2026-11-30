@@ -1,0 +1,137 @@
+*{
+    font-family: "Rubik", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #161d23;
+}
+
+.loginContainer{
+    box-shadow: -10px -10px #d2e1cc;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #5e8d83;
+    width: 350px;
+    min-height: 400px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.loginOrRegisterText{
+    flex-shrink: 0;
+    min-height: 50px;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    color: #d2e1cc;
+    background-color: #214457;
+}
+
+.infoContainer{
+    flex:1;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #a52d59;
+    margin-bottom: 5px;
+}
+
+.credentialsContainer{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 0px solid blue
+}
+
+.username,
+.usernameOrEmail,
+.password,
+.email{
+    min-height: 30px;
+    background-color: #d2e1cc;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.loginBtnContainer{
+    flex-shrink: 0;
+    min-height: 30px;
+    display: flex;
+    flex-direction: row;
+}
+
+.loginBtn{
+    flex: 1;
+    color : #a52d59;
+    border: none;
+    border-radius: 5px;
+    font-size: large;
+    font-weight: bold;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.loginOrRegisterBtnContainer{
+    flex-shrink: 0;
+    min-height: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.loginOrRegisterBtn{
+    width: 50%;
+    color: #a52d59;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.loginOrRegisterBtnContainer label{
+    font-weight: bold;
+    font-size: large;
+    color:#214457;
+}
+
+@keyframes msgAppear{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+.forMsgText{
+    background-color: #d93651;
+    color: white;
+    width: 350px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: -5px -5px #d2e1cc;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    animation: msgAppear 0.2s ease-out;
+}
+

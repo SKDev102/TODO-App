@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel = "stylesheet" href = "login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+</head>
+<body>
+    <div class = "loginContainer">
+        <div class = "loginOrRegisterText" >
+            <p id = "loginOrRegisterText">Login</p>
+        </div>
+        <div class = "infoContainer">
+            <div class = "credentialsContainer">
+                <input type = "text" class = "username" id = "username" placeholder="Username" hidden>
+                <input type = "text" class = "email" id = "email" placeholder="Email ID" hidden>
+                <input type = "text" class = "usernameOrEmail" id = "usernameOrEmail" placeholder="Username / Email ID">
+                <input type = "text" class = "password" id = "password" placeholder="Password">
+            </div>
+            <div class = "loginBtnContainer">
+                <button class = "loginBtn" id = "loginBtn">Login</button>
+            </div>
+        </div>
+        <div class = "loginOrRegisterBtnContainer">
+            <label for = "loginOrRegisterBtn" id = "loginOrRegisterBtnLabel">Don't Have an Account?</label>
+            <button class = "loginOrRegisterBtn" id = "loginOrRegisterBtn">Register</button>
+        </div>
+    </div>
+    <div class = "forMsgText" id = "forMsgText" hidden>
+        <p id = "forMsg"></p>
+    </div>
+
+</body>
+<script src="login.js"></script>
+</html>
